@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use ARDataGen, please cite the associated EUSIPCO 2025 publication."
+title: "RoboSAPIENS-ARDataGen: Augmented Reality-Based Human-Centric Dataset Generation"
+type: software
+repository-code: "https://github.com/INTO-CPS-Association/robosapiens-ARDataGen"
+authors:
+  - family-names: "Vasileiadis"
+    given-names: "Alexandros K."
+  - family-names: "Nikolaidis"
+    given-names: "Nikos"
+preferred-citation:
+  type: conference-paper
+  title: "Generation of Annotated Data for Human-Centric Computer Vision Tasks Using Augmented Reality"
+  authors:
+    - family-names: "Vasileiadis"
+      given-names: "Alexandros K."
+    - family-names: "Nikolaidis"
+      given-names: "Nikos"
+  conference:
+    name: "33rd European Signal Processing Conference (EUSIPCO 2025)"
+  year: 2025
+  start: 785
+  end: 789
+  url: "https://eusipco2025.org/wp-content/uploads/pdfs/0000785.pdf"
