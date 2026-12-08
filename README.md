@@ -99,9 +99,9 @@ The project is presented through the [INTO-CPS Association](https://github.com/I
 
 ## Attribution and license
 
-The associated research was funded in part by the European Union's research and innovation projects **OpenDR** (Horizon 2020, grant agreement **No. 871449**) and **RoboSAPIENS** (Horizon Europe, grant agreement **No. 101133807**).
+The associated research was supported in part by European Union research and innovation funding, including the **RoboSAPIENS** project (Horizon Europe, grant agreement **No. 101133807**).
 
-The application, its 3D assets and the dataset remain under the terms of their original authors and are not licensed by this repository. As stated in the original documentation, the application should not be used for commercial or unauthorized activities, and the developer is not responsible for any misuse. For scholarly use, cite the EUSIPCO 2025 paper above and the repository's `CITATION.cff`, and acknowledge the [original application repository](https://github.com/Alexandros-Vas/AR_Humanoid_App).
+The application, its assets and the dataset remain under the terms of their original authors. They are intended for research and educational use, not for commercial or unauthorized purposes. For scholarly use, cite the EUSIPCO 2025 paper above and the repository's `CITATION.cff`, and acknowledge the [original application repository](https://github.com/Alexandros-Vas/AR_Humanoid_App).
 
 ### BibTeX
 
